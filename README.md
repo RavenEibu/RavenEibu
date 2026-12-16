@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://raveneibu.github.io/"><img src="https://img.shields.io/badge/Portfolio-raveneibu.github.io-4CC9F0?style=flat-square&labelColor=0D1117" alt="Portfolio"></a>
-  <a href="https://raveneibu.github.io/cv.html"><img src="https://img.shields.io/badge/CV-EN_%2F_ES-E6EDF3?style=flat-square&labelColor=0D1117" alt="CV Online"></a>
-  <a href="https://raveneibu.github.io/assets/Agustin-Arce-Martinez-CV-EN.pdf"><img src="https://img.shields.io/badge/PDF-CV_EN-3FD66B?style=flat-square&labelColor=0D1117" alt="Download CV (EN)"></a>
-  <a href="https://raveneibu.github.io/assets/Agustin-Arce-Martinez-CV-ES.pdf"><img src="https://img.shields.io/badge/PDF-CV_ES-3FD66B?style=flat-square&labelColor=0D1117" alt="Descargar CV (ES)"></a>
-  <a href="mailto:arcemartinez.agustin@gmail.com"><img src="https://img.shields.io/badge/Email-arcemartinez.agustin%40gmail.com-4CC9F0?style=flat-square&labelColor=0D1117" alt="Email"></a>
+  <a href="https://raveneibu.github.io/"><img src="https://img.shields.io/badge/Portfolio-raveneibu.github.io-FF9830?style=flat-square&labelColor=0A0604" alt="Portfolio"></a>
+  <a href="https://raveneibu.github.io/cv.html"><img src="https://img.shields.io/badge/CV-EN_%2F_ES-FFF0DD?style=flat-square&labelColor=0A0604" alt="CV Online"></a>
+  <a href="https://raveneibu.github.io/assets/Agustin-Arce-Martinez-CV-EN.pdf"><img src="https://img.shields.io/badge/PDF-CV_EN-50FF60?style=flat-square&labelColor=0A0604" alt="Download CV (EN)"></a>
+  <a href="https://raveneibu.github.io/assets/Agustin-Arce-Martinez-CV-ES.pdf"><img src="https://img.shields.io/badge/PDF-CV_ES-50FF60?style=flat-square&labelColor=0A0604" alt="Descargar CV (ES)"></a>
+  <a href="mailto:arcemartinez.agustin@gmail.com"><img src="https://img.shields.io/badge/Email-arcemartinez.agustin%40gmail.com-FF9830?style=flat-square&labelColor=0A0604" alt="Email"></a>
 </p>
 
 ---
