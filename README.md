@@ -6,14 +6,17 @@
 
 <p align="center">
   <a href="https://raveneibu.github.io/"><img src="https://img.shields.io/badge/Portfolio-raveneibu.github.io-4CC9F0?style=flat-square&labelColor=0D1117" alt="Portfolio"></a>
-  <a href="https://raveneibu.github.io/choco-editor/"><img src="https://img.shields.io/badge/Live_App-Choco_Editor-3FD66B?style=flat-square&labelColor=0D1117" alt="Choco Editor Live"></a>
+  <a href="https://raveneibu.github.io/cv.html"><img src="https://img.shields.io/badge/CV-EN_%2F_ES-E6EDF3?style=flat-square&labelColor=0D1117" alt="CV"></a>
+  <a href="mailto:arcemartinez.agustin@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-4CC9F0?style=flat-square&labelColor=0D1117" alt="Email"></a>
   <a href="https://ko-fi.com/raveneibu"><img src="https://img.shields.io/badge/Ko--fi-Support_in_USD-FF6B9A?style=flat-square&labelColor=0D1117" alt="Ko-fi"></a>
   <a href="https://cafecito.app/raveneibu"><img src="https://img.shields.io/badge/Cafecito-Argentina-FFB000?style=flat-square&labelColor=0D1117" alt="Cafecito"></a>
 </p>
 
-I’m **Agustín Arce Martínez** (`@RavenEibu`), from San Luis, Argentina. I build free, open-source tools for Linux, Android, audio/MIDI hardware, and desktop interfaces — focused on low latency, native OS layers, and pure-black OLED craft.
+I’m **Agustín Arce Martínez** (`@RavenEibu`), Software Development Team Lead from San Luis, Argentina — working in 24×7 IBM Netcool telecom monitoring, RHEL/Solaris/Linux systems, and Ansible-managed ZFS/ZeroTier infrastructure.
 
-### On the bench
+Outside work I build **Auctor** (a BYO-AI / BYO-Repo knowledge, rules, and governed-learning framework in development), Rust systems tools (**Specula**, **OxideMD**), and local-first software for Linux, Android, and MIDI hardware.
+
+### Public repositories
 
 | Code | Module | What it does | Stack | Link |
 |---|---|---|---|---|
@@ -26,8 +29,9 @@ I’m **Agustín Arce Martínez** (`@RavenEibu`), from San Luis, Argentina. I bu
 | `SYS-03` | **[ASUS Mic-Mute LED](https://github.com/RavenEibu/asus-microphone-mute-light-driver)** | Unprivileged event-driven systemd service syncing ASUS mic-mute LED with PipeWire/ALSA | Shell · systemd | [Repo](https://github.com/RavenEibu/asus-microphone-mute-light-driver) |
 | `SYS-04` | **[ASUS Max Fan](https://github.com/RavenEibu/asus-fan-control-driver)** | Unprivileged max-fan PWM toggle installer for ASUS notebooks via safe `udev` rules | Shell · udev | [Repo](https://github.com/RavenEibu/asus-fan-control-driver) |
 
-### Support
+### Contact & support
 
-All tools are 100% free and open source. If any of them saved you time or upgraded your setup:
-- **International (USD / PayPal):** [ko-fi.com/raveneibu](https://ko-fi.com/raveneibu)
-- **Argentina (ARS / Mercado Pago):** [cafecito.app/raveneibu](https://cafecito.app/raveneibu)
+- **Portfolio & CV:** [raveneibu.github.io](https://raveneibu.github.io/) · [CV (EN/ES)](https://raveneibu.github.io/cv.html)
+- **Email:** [arcemartinez.agustin@gmail.com](mailto:arcemartinez.agustin@gmail.com)
+- **Support (USD / PayPal):** [ko-fi.com/raveneibu](https://ko-fi.com/raveneibu)
+- **Support (ARS / Mercado Pago):** [cafecito.app/raveneibu](https://cafecito.app/raveneibu)
