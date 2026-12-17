@@ -10,6 +10,8 @@
 
 <p align="center">
   <a href="https://raveneibu.github.io/"><img src="https://img.shields.io/badge/Portfolio-raveneibu.github.io-FF9830?style=flat-square&labelColor=0A0604" alt="Portfolio"></a>
+  <a href="https://raveneibu.github.io/aucten/"><img src="https://img.shields.io/badge/Aucten_Docs-v0.11.0-50FF60?style=flat-square&labelColor=0A0604" alt="Aucten Docs"></a>
+  <a href="https://pypi.org/project/aucten/"><img src="https://img.shields.io/badge/PyPI-aucten_0.11.0-20F0FF?style=flat-square&labelColor=0A0604" alt="PyPI aucten 0.11.0"></a>
   <a href="https://raveneibu.github.io/cv.html"><img src="https://img.shields.io/badge/CV-EN_%2F_ES-FFF0DD?style=flat-square&labelColor=0A0604" alt="CV Online"></a>
   <a href="https://raveneibu.github.io/assets/Agustin-Arce-Martinez-CV-EN.pdf"><img src="https://img.shields.io/badge/PDF-CV_EN-50FF60?style=flat-square&labelColor=0A0604" alt="Download CV (EN)"></a>
   <a href="https://raveneibu.github.io/assets/Agustin-Arce-Martinez-CV-ES.pdf"><img src="https://img.shields.io/badge/PDF-CV_ES-50FF60?style=flat-square&labelColor=0A0604" alt="Descargar CV (ES)"></a>
@@ -32,7 +34,7 @@
     </td>
     <td width="50%" valign="top">
       <strong>Independent Systems &amp; R&amp;D</strong><br><br>
-      &bull; <strong><a href="https://raveneibu.github.io/#core">Aucten</a></strong> — BYO-AI / BYO-Repo knowledge, rules &amp; governed learning system for anyone, across <em>any</em> workflow<br>
+      &bull; <strong><a href="https://raveneibu.github.io/aucten/">Aucten v0.11.0</a></strong> (<a href="https://pypi.org/project/aucten/">PyPI</a>) — BYO-AI / BYO-Storage knowledge, rules &amp; governed learning system for any AI (Git, Google Drive, Notion, local, S3)<br>
       &bull; <strong>Rust &amp; Local-First Tools</strong> — <strong>Specula</strong>, <strong>OxideMD</strong>, and deterministic zero-bloat utilities<br>
       &bull; <strong>Hardware &amp; OS Bridges</strong> — Android-to-Linux input, PipeWire audio, Web MIDI &amp; safe Linux udev/systemd drivers
     </td>
@@ -40,11 +42,11 @@
 </table>
 
 <p align="center">
-  <a href="https://raveneibu.github.io/#core">
+  <a href="https://raveneibu.github.io/aucten/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/aucten-dark.png">
       <source media="(prefers-color-scheme: light)" srcset="assets/aucten-light.png">
-      <img src="assets/aucten-dark.png" width="100%" alt="Aucten — BYO-AI / BYO-Repo knowledge, rules, and governed learning framework">
+      <img src="assets/aucten-dark.png" width="100%" alt="Aucten v0.11.0 — Live on PyPI · BYO-AI / BYO-Storage knowledge, rules, and governed learning framework">
     </picture>
   </a>
 </p>
@@ -53,6 +55,7 @@
 
 | ID | Project | Scope | Stack | Access |
 |---|---|---|---|---|
+| `FW-00` | **[Aucten](https://github.com/RavenEibu/aucten)** | Switch AI, keep your context: BYO-AI / BYO-Storage framework (zero-CLI cloud start + zero-dep Python CLI, 26 cmds, FTS5, 30+99 skills) | `Python` · `PyPI` | [Live Docs](https://raveneibu.github.io/aucten/) · [PyPI](https://pypi.org/project/aucten/) · [Repo](https://github.com/RavenEibu/aucten) |
 | `SYS-01` | **[TabPad](https://github.com/RavenEibu/tabpad)** | Turn any Android tablet into a native Linux multitouch trackpad (`~2 ms` Wi-Fi UDP, `<1 ms` USB, BT) | `Kotlin` · `C` | [Repo](https://github.com/RavenEibu/tabpad) |
 | `SIG-01` | **[Choco Editor](https://github.com/RavenEibu/choco-editor)** | Unofficial zero-install Web MIDI editor for the M-VAVE Chocolate footswitch | `HTML` · `Web MIDI` | [Live App](https://raveneibu.github.io/choco-editor/) · [Repo](https://github.com/RavenEibu/choco-editor) |
 | `SIG-02` | **[Sony INZONE Buds for Linux](https://github.com/RavenEibu/sony-inzone-buds-linux)** | PipeWire integration & native GTK4 Game/Chat mixer for the PC-mode USB dongle | `Python` · `GTK4` | [Repo](https://github.com/RavenEibu/sony-inzone-buds-linux) |
@@ -69,7 +72,7 @@
 | **Operations & Monitoring** | `IBM Netcool / OMNIbus` · `Netcool/Impact` · `Probes & Gateways` · `24×7 Telecom Incident Ops` |
 | **Systems & Languages** | `Rust` · `Python` · `C` · `Kotlin` · `Bash` · `SQL` · `JavaScript` |
 | **Infrastructure & Linux** | `RHEL` · `Solaris` · `Fedora` · `ZFS` · `ZeroTier` · `Ansible` · `systemd` · `Git` |
-| **AI & Context Systems** | `Aucten (BYO-AI / BYO-Repo)` · `Deterministic Routing` · `Local LLMs (27B+)` · `Governed Skills` |
+| **AI & Context Systems** | `Aucten v0.11 (BYO-AI / BYO-Storage)` · `SQLite FTS5` · `Deterministic Routing` · `Local LLMs (27B+)` · `Governed Skills` |
 
 ### Support & Contact
 
