@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
       <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-      <img src="assets/banner-dark.png" width="100%" alt="Agustín Arce Martínez — Developer Team Leader, IBM Netcool, Linux/ZFS infrastructure, Rust & Auctor (QR to raveneibu.github.io)">
+      <img src="assets/banner-dark.png" width="100%" alt="Agustín Arce Martínez — Developer Team Leader, IBM Netcool, Linux/ZFS infrastructure, Rust & Aucten (QR to raveneibu.github.io)">
     </picture>
   </a>
 </p>
@@ -20,7 +20,7 @@
 
 ### Overview
 
-**Software Development Team Lead** based in **San Luis, Argentina** with **7+ years** in mission-critical telecom monitoring and systems engineering. I lead engineering teams (*up to 5 direct reports; currently 2*) across 24×7 **IBM Netcool** operations, **RHEL/Solaris/Linux** infrastructure, and **Ansible-managed ZFS/ZeroTier** environments — while building **Auctor** and local-first **Rust** and hardware utilities outside work.
+**Software Development Team Lead** based in **San Luis, Argentina** with **7+ years** in mission-critical telecom monitoring and systems engineering. I lead engineering teams (*up to 5 direct reports; currently 2*) across 24×7 **IBM Netcool** operations, **RHEL/Solaris/Linux** infrastructure, and **Ansible-managed ZFS/ZeroTier** environments — while building **Aucten** and local-first **Rust** and hardware utilities outside work.
 
 <table>
   <tr>
@@ -32,7 +32,7 @@
     </td>
     <td width="50%" valign="top">
       <strong>Independent Systems &amp; R&amp;D</strong><br><br>
-      &bull; <strong><a href="https://raveneibu.github.io/#core">Auctor</a></strong> — BYO-AI / BYO-Repo knowledge, rules &amp; governed learning system for anyone, across <em>any</em> workflow<br>
+      &bull; <strong><a href="https://raveneibu.github.io/#core">Aucten</a></strong> — BYO-AI / BYO-Repo knowledge, rules &amp; governed learning system for anyone, across <em>any</em> workflow<br>
       &bull; <strong>Rust &amp; Local-First Tools</strong> — <strong>Specula</strong>, <strong>OxideMD</strong>, and deterministic zero-bloat utilities<br>
       &bull; <strong>Hardware &amp; OS Bridges</strong> — Android-to-Linux input, PipeWire audio, Web MIDI &amp; safe Linux udev/systemd drivers
     </td>
@@ -42,9 +42,9 @@
 <p align="center">
   <a href="https://raveneibu.github.io/#core">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/auctor-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset="assets/auctor-light.png">
-      <img src="assets/auctor-dark.png" width="100%" alt="Auctor — BYO-AI / BYO-Repo knowledge, rules, and governed learning framework">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/aucten-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/aucten-light.png">
+      <img src="assets/aucten-dark.png" width="100%" alt="Aucten — BYO-AI / BYO-Repo knowledge, rules, and governed learning framework">
     </picture>
   </a>
 </p>
@@ -69,7 +69,7 @@
 | **Operations & Monitoring** | `IBM Netcool / OMNIbus` · `Netcool/Impact` · `Probes & Gateways` · `24×7 Telecom Incident Ops` |
 | **Systems & Languages** | `Rust` · `Python` · `C` · `Kotlin` · `Bash` · `SQL` · `JavaScript` |
 | **Infrastructure & Linux** | `RHEL` · `Solaris` · `Fedora` · `ZFS` · `ZeroTier` · `Ansible` · `systemd` · `Git` |
-| **AI & Context Systems** | `Auctor (BYO-AI / BYO-Repo)` · `Deterministic Routing` · `Local LLMs (27B+)` · `Governed Skills` |
+| **AI & Context Systems** | `Aucten (BYO-AI / BYO-Repo)` · `Deterministic Routing` · `Local LLMs (27B+)` · `Governed Skills` |
 
 ### Support & Contact
 
