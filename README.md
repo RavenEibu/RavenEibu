@@ -71,17 +71,16 @@
 | **Infrastructure & Linux** | `RHEL` · `Solaris` · `Fedora` · `ZFS` · `ZeroTier` · `Ansible` · `systemd` · `Git` |
 | **AI & Context Systems** | `Auctor (BYO-AI / BYO-Repo)` · `Deterministic Routing` · `Local LLMs (27B+)` · `Governed Skills` |
 
----
+### Support & Contact
 
 <p align="center">
-  <strong>Contact</strong> &nbsp;·&nbsp;
-  <a href="https://raveneibu.github.io/">raveneibu.github.io</a> &nbsp;·&nbsp;
+  <a href="https://ko-fi.com/raveneibu"><img src="https://img.shields.io/badge/Ko--fi-Support_in_USD-FF9830?style=for-the-badge&logo=ko-fi&logoColor=FFF0DD&labelColor=0A0604" alt="Support on Ko-fi (USD)"></a>
+  &nbsp;
+  <a href="https://cafecito.app/raveneibu"><img src="https://img.shields.io/badge/Cafecito-Argentina_(ARS)-50FF60?style=for-the-badge&logo=buymeacoffee&logoColor=FFF0DD&labelColor=0A0604" alt="Apoyar en Cafecito (ARS)"></a>
+</p>
+
+<p align="center">
+  <a href="https://raveneibu.github.io/"><strong>raveneibu.github.io</strong></a> &nbsp;·&nbsp;
   <a href="https://raveneibu.github.io/cv.html">CV (EN / ES)</a> &nbsp;·&nbsp;
   <a href="mailto:arcemartinez.agustin@gmail.com">arcemartinez.agustin@gmail.com</a>
-  <br>
-  <sub>
-    If any of my open tools saved you time:
-    <a href="https://ko-fi.com/raveneibu">Ko-fi (USD)</a> &middot;
-    <a href="https://cafecito.app/raveneibu">Cafecito (ARS)</a>
-  </sub>
 </p>
