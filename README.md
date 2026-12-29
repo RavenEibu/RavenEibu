@@ -19,7 +19,7 @@ I build tools for Linux and for working with AI. Since 2020 I have led a develop
 | [Sony INZONE Buds for Linux](https://github.com/RavenEibu/sony-inzone-buds-linux) | Shows game audio, chat and the microphone as separate devices, with a balance control. |
 | [gnome-scale-duel](https://github.com/RavenEibu/gnome-scale-duel) | Compares GNOME display scales in a blind tournament. |
 | [Pixels Wallpaper Generator](https://github.com/RavenEibu/pixels-wallpaper-generator) | Generates 8K pixel art wallpapers. The same seed always gives the same image. |
-| [EVA Noctis](https://github.com/RavenEibu/eva-noctis) | 28 color themes for VS Code, kitty and Ghostty, inspired by Evangelion. |
+| [EVA Noctis](https://github.com/RavenEibu/eva-noctis) | 40 color themes for VS Code, terminals and T3 Code, inspired by Evangelion. |
 | [ASUS Mic-Mute LED](https://github.com/RavenEibu/asus-microphone-mute-light-driver) | Keeps the light on the mute key in sync with the microphone, on ASUS laptops with Linux. |
 | [ASUS Max Fan](https://github.com/RavenEibu/asus-fan-control-driver) | Sets the fans of an ASUS laptop to full speed without using sudo each time. |
 
